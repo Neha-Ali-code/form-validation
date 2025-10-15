@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./form.css">
+</head>
+<body>
+   <h1>Fill this form</h1>
+    <div class="container-fluid" style="width: 70%; margin: auto; height: 50rem;">
+    <form class="form" >
+    <label for="name">Name</label>
+    <input type="text" id="name" required>
+       <div class="error" id="nameError"></div>
+
+    <label for="email">E-mail</label>
+    <input type="email" id="email" required>
+       <div class="error" id="erroremail"></div>
+
+    <label for="password">password</label>
+    <input type="password"id="password" required>
+      <div class="error" id="wrongpassword"></div>
+
+    <label for="age">Age</label>
+    <input type="number" id="age" required>
+       <div class="error" id="wrongage"></div>
+
+    <label for="terms" class="checkp">Terms and conditions</label>
+    <input type="checkbox" id="terms" required><span>By using this service, you agree to provide accurate information and follow all usage guidelines.
+We are not responsible for any data loss or technical issues that may occur.
+Continued use of the service implies acceptance of all current and future terms.</span>
+<div class="error" id="notaccept"></div>
+    <label for="country">Select your country</label>
+    <select name="countery" id="country" required>
+        <option value="pakistan">Pakistan</option>
+        <option value="India">India</option>
+        <option value="USA">USA</option>
+        <option value="russia">Russia</option>
+        <option value="Australia">Australia</option>
+     </select>
+<label for="date">Date</label>
+<input type="date" id="date"required>
+   <div class="error" id="pastdate"></div>
+
+<label for="file">Upload a file</label>
+<input type="file" id="file"required>
+   <div class="error" id="Uploadfile"></div>
+<button type="button" id="submit"> Submit</button>
+<button type="button" id="reset">Reset</button>
+</form></div>
+<script src="form.js"></script>    
+</body>
+</html>

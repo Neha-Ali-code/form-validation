@@ -1,0 +1,35 @@
+* {margin: 0;
+padding: 0%;
+box-sizing: border-box;};
+
+
+.container-fluid {width: 50%; margin: auto;}
+ h1 {text-align: center;} 
+form { box-shadow: 2px 2px 5px black; background-image: linear-gradient(rgb(255, 255, 255) , white, rgb(183, 181, 181)); width: 100%; margin: auto; display:flex; flex-direction: column; flex-wrap: wrap; height: auto; 
+padding-top: 1rem;padding-bottom: 1rem; padding-left: 0.5rem; border: 0.1rem solid black; align-items: flex-start;}
+form label {font-family: 'Times New Roman', Times, serif; font-weight: 700; margin: 0.3rem;}
+input { margin: 0.5rem;width: 40%; height: 2rem;}
+form select:focus {
+  border-color: #00ffff;
+  outline: none;
+}
+
+
+  #terms {
+  width: auto;
+  margin: 0;
+}
+
+
+form input:focus {color: blue;}
+input:focus {color: #00ffff;}
+
+
+.error.valid {color: green;}
+.error.invalid {color: red;}
+select { margin: 0.3rem; width: 15rem; height: 2rem;}
+button{height: 2rem;}
+#submit {width: 20%; margin: auto; background-color: green; color: white; font-family: serif; 
+margin-bottom: 0.3rem ;}
+#submit:hover {transform: scale(1.1); background-color: yellowgreen; font-weight: 800;}
+#reset {width: 20%; margin: auto; font-family: serif;}
